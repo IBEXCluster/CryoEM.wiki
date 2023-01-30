@@ -77,7 +77,7 @@ Reference: https://doi.org/10.3390/life12081267
 
 ## 2. Ctfind-4.1
 &nbsp; &nbsp; **Source code:**  https://grigoriefflab.umassmed.edu/ctffind4 <br> 
-&nbsp; &nbsp;** Module name:** `module load ctffind/4.1.14`  <br> 
+&nbsp; &nbsp;**Module name:** `module load ctffind/4.1.14`  <br> 
 &nbsp; &nbsp; **Dependency:** <br> `gnuplot`  &nbsp; &nbsp; (Addressed as a sub-module gnuplot/5.0.0 and user may not require to add or look for additional software). <br> 
 &nbsp; &nbsp; **For Relion integration variable:** <br>
  &nbsp; &nbsp; export RELION_CTFFIND_EXECUTABLE=/ibex/sw/csg/ctffind/4.1.14/linux_binary/bin/ctffind <br>
@@ -103,48 +103,55 @@ Reference: https://doi.org/10.3390/life12081267
 &nbsp; &nbsp; **Cuda/GPU support:** Yes <br> 
 
 
-6.	Unblur & summovie 
-Source code: https://grigoriefflab.umassmed.edu/unblur_summovie
+## 6. Unblur & summovie 
+&nbsp; &nbsp; Source code: https://grigoriefflab.umassmed.edu/unblur_summovie <br>
+<br>
+<br>
+&nbsp; &nbsp; **Module name:** module load unblur/1.0.2 <br>
+&nbsp; &nbsp; **Dependency:** <br>  &nbsp; &nbsp; gnuplot &nbsp; &nbsp; (Addressed as a sub-module gnuplot/5.0.0 and the user may not require to add any additional software or modules). <br>
+&nbsp; &nbsp; **Dependency:** GNU plot <br>
+&nbsp; &nbsp; **Cuda/GPU support:** Yes <br>
 
-Module name: module load unblur/1.0.2
-Dependency: gnuplot 
-Addressed as a sub-module gnuplot/5.0.0 and the user may not require to add additional software or modules
-Dependency: GNU plot 
-Cuda/GPU support: Yes
+<br> <br> 
+&nbsp; &nbsp; **Module name:** <br> &nbsp; &nbsp; `module load summovie/1.0.2` <br>
+&nbsp; &nbsp; **Dependency:** None  <br>
+&nbsp; &nbsp; **Cuda/GPU support:** No <br>
 
-Module name: module load summovie/1.0.2 
-Dependency: None 
-Cuda/GPU support: No
-
-7.	Resmap
-Source code: http://resmap.sourceforge.net/
-Module name: module load resmap/1.1.4 
-Dependency: Python, Numpy, GNU plot 
-Added as a conda env. and no additional modules or software required. 
-For Relion integration variable: 
-Export RELION_RESMAP_EXECUTABLE= /ibex/sw/csg/resmap/1.1.4/linux_binary/ResMap
-	Cuda/GPU support: No
-
-
-
-8.	cisTEM
-Source code: https://cistem.org/ 
-Module name:  module load cistem/1.0.0
-Dependency: none 
-             Cuda/GPU support: No
+## 7. Resmap
+&nbsp; &nbsp; **Source code:** http://resmap.sourceforge.net/ <br>
+&nbsp; &nbsp; Module name: module load resmap/1.1.4  <br>
+&nbsp; &nbsp; Dependency: Python, Numpy, GNU plot <br>
+Added as a conda env. and no additional modules or software required.  <br>
+&nbsp; &nbsp; For Relion integration variable:  <br>
+&nbsp; &nbsp; Export RELION_RESMAP_EXECUTABLE= /ibex/sw/csg/resmap/1.1.4/linux_binary/ResMap <br>
+&nbsp; &nbsp;	Cuda/GPU support: No <br>
 
 
-9.	CryoDRGN 
-Source code: https://github.com/zhonge/cryodrgn
-Module name:  module load cryodrgn/1.1.2
-Dependency:  pytorch, pandas, jupyterlab 
- Added as a conda env. and no additional modules or software required 
-Cuda/GPU support: Yes (e.g., for training the dataset) 
 
-10.	DeepEMhancer
-Source code: https://github.com/rsanchezgarc/deepEMhancer
-Module name:  module load deepemhancer/0.15 
-Dependency: Cuda 11.8, tensorflow-gpu=2.10
-Added as a conda env. for cuda and TensorFlow and no additional modules or software required 
-Cuda/GPU support: Yes (e.g., for deepLearning and multi-GPUs) 
+## 8. cisTEM
+&nbsp; &nbsp; **Source code:** https://cistem.org/  
+&nbsp; &nbsp; **Module name:**  <br> 
+&nbsp; &nbsp; `module load cistem/1.0.0` <br>
+&nbsp; &nbsp; **Dependency:** none  <br>
+&nbsp; &nbsp; **Cuda/GPU support:** No <br>
+
+
+## 9. CryoDRGN 
+&nbsp; &nbsp; **Source code:** 
+&nbsp; &nbsp; https://github.com/zhonge/cryodrgn <br>
+&nbsp; &nbsp; **Module name:** <br> 
+&nbsp; &nbsp; `module load cryodrgn/1.1.2` <br>
+&nbsp; &nbsp; **Dependency:**  `pytorch`, `pandas`, `jupyterlab`  <br>
+&nbsp; &nbsp; Added as a conda env. and no additional modules or software required  <br>
+&nbsp; &nbsp; **Cuda/GPU support:** Yes (e.g., for training the dataset)  <br>
+
+## 10. DeepEMhancer
+&nbsp; &nbsp; **Source code:** 
+ &nbsp; &nbsp;  https://github.com/rsanchezgarc/deepEMhancer <br>
+&nbsp; &nbsp; **Module name:** <br> 
+&nbsp; &nbsp; `module load deepemhancer/0.15` <br>
+&nbsp; &nbsp; **Dependency:** <br> 
+&nbsp; &nbsp; `Cuda 11.8`, `tensorflow-gpu 2.10` <br>
+&nbsp; &nbsp; Added as a conda env. for cuda and TensorFlow and no additional modules are required <br>
+&nbsp; &nbsp; **Cuda/GPU support:** Yes (e.g., for deepLearning and multi-GPUs) <br>
 
