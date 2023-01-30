@@ -35,3 +35,12 @@ Example: <br>
 `$ relion --version` <br> 
   &nbsp; &nbsp; &nbsp; RELION version: 4.0.0-commit-138b9c 
  &nbsp; &nbsp; &nbsp; Precision: BASE=double`
+
+# 2. Relion 3.1.0 
+
+Please use `module load relion/3.1.0/cuda11.0` <br/>
+
+This Relion version 3.1.0 includes (a) Open MPI v4.0.3, (b) Cuda 11.0 and (c) GNU compiler 6.4.0. 
+The user many not require to add additional software stack. 
+
+
