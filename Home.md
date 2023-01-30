@@ -92,7 +92,7 @@ Reference: https://doi.org/10.3390/life12081267
 &nbsp; &nbsp; **Source code:**  https://cb.csail.mit.edu/cb/topaz/ <br>
 &nbsp; &nbsp; **Module name:** `module load topaz/0.2.5` <br>
 &nbsp; &nbsp; **Dependency:** none <br>
-&nbsp; &nbsp; **For Relion integration variable: ** <br>
+&nbsp; &nbsp; **For Relion integration variable:** <br>
 &nbsp; &nbsp; `Export RELION_TOPAZ_EXECUTABLE=/ibex/sw/csg/topaz/0.2.5/el7.9_conda/miniconda3/envs/topaz/bin/topaz` <br>
 &nbsp; &nbsp; **Cuda/GPU support:** Yes <br>
 
