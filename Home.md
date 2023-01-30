@@ -57,23 +57,23 @@ Reference: https://doi.org/10.3390/life12081267
 
 ## 0. PDF viewer 
 &nbsp; &nbsp; **Linux binary:**  evince <br> 
-&nbsp; &nbsp; For Relion integration variable: <br> 
-	`export RELION_PDFVIEWER_EXECUTABLE=evince`
-    &nbsp; &nbsp; Example: 
+&nbsp; &nbsp; **For Relion integration variable:** <br> 
+&nbsp; &nbsp;	`export RELION_PDFVIEWER_EXECUTABLE=evince` <br> 
+    &nbsp; &nbsp; **Example:** <br> 
  &nbsp; &nbsp;      `$RELION_PDFVIEWER_EXECUTABLE histogram_nrparts.eps ` <br> 
 &nbsp; &nbsp; 	`$RELION_PDFVIEWER_EXECUTABLE myfile.pdf` <br> 
-&nbsp; &nbsp; **Dependency:** none
-&nbsp; &nbsp; **Cuda/GPU support:** N/A
+&nbsp; &nbsp; **Dependency:** none <br> 
+&nbsp; &nbsp; **Cuda/GPU support:** N/A <br> 
 
 
-1.	Motioncor2
-Source code: https://emcore.ucsf.edu/ucsf-software 
-Module name: module load motioncor2/1.5.0
-Dependency: cuda/11.2.2 
-Addressed internally adding as a sub-module and user may not require adding or look for additional software) 
-	For Relion integration variable:  
-export RELION_MOTIONCOR2_EXECUTABLE=/ibex/sw/csg/motioncor2/1.5.0/linux_binary/MotionCor2_1.5.0/MotionCor2
-Cuda/GPU support: Yes
+## 1.Motioncor2
+&nbsp; &nbsp; **Source code:** https://emcore.ucsf.edu/ucsf-software <br> 
+&nbsp; &nbsp; **Module name:** module load motioncor2/1.5.0 <br> 
+&nbsp; &nbsp; **Dependency:** cuda/11.2.2 <br> 
+&nbsp; &nbsp; Addressed internally adding as a sub-module and user may not require adding or look for additional software <br> 
+&nbsp; &nbsp;	`For Relion integration variable: ` <br> 
+&nbsp; &nbsp; `export RELION_MOTIONCOR2_EXECUTABLE=/ibex/sw/csg/motioncor2/1.5.0/linux_binary/MotionCor2_1.5.0/MotionCor2` <br> 
+&nbsp; &nbsp; **Cuda/GPU support:** Yes <br> 
 
 
 2.	Ctfind-4.1
