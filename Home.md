@@ -45,7 +45,7 @@ The user many not require to add additional software stack.
 
 <br> 
 
-# Relion workflow 
+# Relion workflow and third-party software 
 
 Some third-party software for (a) Particle picking (b) Ab initio model building, 3D Classification/Refinement and (c) Post processing are included in Ibex cluster.    
 
@@ -68,42 +68,39 @@ Reference: https://doi.org/10.3390/life12081267
 
 ## 1. Motioncor2
 &nbsp; &nbsp; **Source code:** https://emcore.ucsf.edu/ucsf-software <br> 
-&nbsp; &nbsp; **Module name:** module load motioncor2/1.5.0 <br> 
-&nbsp; &nbsp; **Dependency:** cuda/11.2.2  &nbsp; &nbsp; Addressed internally, user may not require to add or look for any additional software <br> 
+&nbsp; &nbsp; **Module name:** <br> `module load motioncor2/1.5.0` <br> 
+&nbsp; &nbsp; **Dependency:** <br> `cuda/11.2.2`  &nbsp; &nbsp; (Addressed internally, user may not require to add or look for any additional software) <br> 
 &nbsp; &nbsp; **For Relion integration variable:**  <br> 
 &nbsp; &nbsp; `export RELION_MOTIONCOR2_EXECUTABLE=/ibex/sw/csg/motioncor2/1.5.0/linux_binary/MotionCor2_1.5.0/MotionCor2` <br> 
 &nbsp; &nbsp; **Cuda/GPU support:** Yes <br> 
 
 
-2.	Ctfind-4.1
-Source code:  https://grigoriefflab.umassmed.edu/ctffind4 
-Module name: module load ctffind/4.1.14  
-Dependency: gnuplot 
-Addressed as a sub-module gnuplot/5.0.0 and user may not require adding or look for additional software. 
-For Relion integration variable: 
-export RELION_CTFFIND_EXECUTABLE=/ibex/sw/csg/ctffind/4.1.14/linux_binary/bin/ctffind
-Cuda/GPU support: Yes
+## 2. Ctfind-4.1
+&nbsp; &nbsp; **Source code:**  https://grigoriefflab.umassmed.edu/ctffind4 <br> 
+&nbsp; &nbsp;** Module name:** `module load ctffind/4.1.14`  <br> 
+&nbsp; &nbsp; **Dependency:** <br> `gnuplot`  &nbsp; &nbsp; (Addressed as a sub-module gnuplot/5.0.0 and user may not require to add or look for additional software). <br> 
+&nbsp; &nbsp; **For Relion integration variable:** <br>
+ &nbsp; &nbsp; export RELION_CTFFIND_EXECUTABLE=/ibex/sw/csg/ctffind/4.1.14/linux_binary/bin/ctffind <br>
+&nbsp; &nbsp; **Cuda/GPU support:** Yes <br>
 
-3.	Gctf
-Source code: https://www.mrc-lmb.cam.ac.uk/kzhang/ 
-Status:  Deprecated (as per the developer advise)  
+## 3. Gctf
+&nbsp; &nbsp; **Source code:** https://www.mrc-lmb.cam.ac.uk/kzhang/ <br>
+&nbsp; &nbsp; **Status:**  Deprecated (as per the developer advise)  <br>
 
 
-4.	TOPAZ
-Source code:  https://cb.csail.mit.edu/cb/topaz/
-Module name: module load topaz/0.2.5
-Dependency: none
-For Relion integration variable: 
-Export RELION_TOPAZ_EXECUTABLE=
-/ibex/sw/csg/topaz/0.2.5/el7.9_conda/miniconda3/envs/topaz/bin/topaz
-Cuda/GPU support: Yes
+## 4. TOPAZ
+&nbsp; &nbsp; **Source code:**  https://cb.csail.mit.edu/cb/topaz/ <br>
+&nbsp; &nbsp; **Module name:** `module load topaz/0.2.5` <br>
+&nbsp; &nbsp; **Dependency:** none <br>
+&nbsp; &nbsp; **For Relion integration variable: ** <br>
+&nbsp; &nbsp; `Export RELION_TOPAZ_EXECUTABLE=/ibex/sw/csg/topaz/0.2.5/el7.9_conda/miniconda3/envs/topaz/bin/topaz` <br>
+&nbsp; &nbsp; **Cuda/GPU support:** Yes <br>
 
-5.	crYOLO 
-Source code:  https://cryolo.readthedocs.io/en/stable/
-Module name: module load cryolo/1.8.4
-Dependency: cudatoolkit=10.0.130 
-Addressed internally with Miniconda3 and user may not require adding or look for additional software. 
-Cuda/GPU support: Yes
+## 5. crYOLO 
+&nbsp; &nbsp; **Source code:**  https://cryolo.readthedocs.io/en/stable/ <br>
+&nbsp; &nbsp; **Module name:** module load cryolo/1.8.4 <br>
+&nbsp; &nbsp; **Dependency:** <br> cudatoolkit=10.0.130 &nbsp; &nbsp; (Addressed internally with Miniconda3 environment and user may not require to add or look for any additional software). <br>
+&nbsp; &nbsp; **Cuda/GPU support:** Yes <br> 
 
 
 6.	Unblur & summovie 
