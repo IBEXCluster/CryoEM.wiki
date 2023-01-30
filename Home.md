@@ -66,12 +66,11 @@ Reference: https://doi.org/10.3390/life12081267
 &nbsp; &nbsp; **Cuda/GPU support:** N/A <br> 
 
 
-## 1.Motioncor2
+## 1. Motioncor2
 &nbsp; &nbsp; **Source code:** https://emcore.ucsf.edu/ucsf-software <br> 
 &nbsp; &nbsp; **Module name:** module load motioncor2/1.5.0 <br> 
-&nbsp; &nbsp; **Dependency:** cuda/11.2.2 <br> 
-&nbsp; &nbsp; Addressed internally adding as a sub-module and user may not require adding or look for additional software <br> 
-&nbsp; &nbsp;	`For Relion integration variable: ` <br> 
+&nbsp; &nbsp; **Dependency:** cuda/11.2.2  &nbsp; &nbsp; Addressed internally, user may not require to add or look for any additional software <br> 
+&nbsp; &nbsp; **For Relion integration variable:**  <br> 
 &nbsp; &nbsp; `export RELION_MOTIONCOR2_EXECUTABLE=/ibex/sw/csg/motioncor2/1.5.0/linux_binary/MotionCor2_1.5.0/MotionCor2` <br> 
 &nbsp; &nbsp; **Cuda/GPU support:** Yes <br> 
 
