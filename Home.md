@@ -9,25 +9,30 @@ Please use `module load relion/4.0.0/openmpi4.0.3_cuda11.2.2` <br/>
 This Relion version 4.0.0 includes (a) Open MPI v4.0.3 and (b) Cuda 11.2.2. 
 The user many not require to add additional software stack. 
 
-Example: 
+Example, Add Relion 4.0.0 version: 
 
 `$ module load relion/4.0.0/openmpi4.0.3_cuda11.2.2`
-<poem>
-Loading module for CUDA 11.2.2
-CUDA 11.2.2 is now loaded
-Loading module for CUDA 11.2.2
-CUDA 11.2.2 is now loaded
-UCX 1.9.0 is now loaded
-Open MPI 4.0.3 is now loaded
-Loading module relion 4.0.0 
-relion 4.0.0 module now loaded
-</poem>
 
-`$ module list 
-Currently Loaded Modulefiles:
-  1) cuda/11.2.2(default)                   3) openmpi/4.0.3-cuda11.2.2(default)
-  2) ucx/1.9.0/cuda11.2.2(default)          4) relion/4.0.0/openmpi4.0.3_cuda11.2.2`
+   &nbsp; &nbsp; &nbsp; Loading module for CUDA 11.2.2 <br> 
+&nbsp; &nbsp; &nbsp; CUDA 11.2.2 is now loaded <br> 
+&nbsp; &nbsp; &nbsp; Loading module for CUDA 11.2.2 <br> 
+&nbsp; &nbsp; &nbsp; CUDA 11.2.2 is now loaded <br> 
+&nbsp; &nbsp; &nbsp; UCX 1.9.0 is now loaded <br> 
+&nbsp; &nbsp; &nbsp; Open MPI 4.0.3 is now loaded <br> 
+&nbsp; &nbsp; &nbsp; Loading module relion 4.0.0 <br> 
+&nbsp; &nbsp; &nbsp; relion 4.0.0 module now loaded <br> 
 
-`$ relion --version 
-RELION version: 4.0.0-commit-138b9c 
-Precision: BASE=double`
+To know the list of modules: <br> 
+
+`$ module list` 
+&nbsp; &nbsp; &nbsp; Currently Loaded Modulefiles:
+&nbsp; &nbsp; &nbsp;   1) cuda/11.2.2(default)  &nbsp; &nbsp; &nbsp;                  3) openmpi/4.0.3-cuda11.2.2(default)
+ &nbsp; &nbsp; &nbsp;  2) ucx/1.9.0/cuda11.2.2(default)       &nbsp; &nbsp; &nbsp;    4) relion/4.0.0/openmpi4.0.3_cuda11.2.2`
+
+<br> 
+To know the Relion version: <br> 
+
+`$ relion --version`
+ 
+ &nbsp; &nbsp; &nbsp; RELION version: 4.0.0-commit-138b9c 
+ &nbsp; &nbsp; &nbsp; Precision: BASE=double`
