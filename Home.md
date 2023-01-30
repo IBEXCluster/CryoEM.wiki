@@ -75,11 +75,11 @@ Reference: https://doi.org/10.3390/life12081267
 
 
 ## 2. Ctfind-4.1
-&nbsp; &nbsp; **Source code:**  https://grigoriefflab.umassmed.edu/ctffind4 <br> 
-&nbsp; &nbsp;**Module name:** `module load ctffind/4.1.14`  <br> 
-&nbsp; &nbsp; **Dependency:** <br> `gnuplot`  &nbsp; &nbsp; (Addressed as a sub-module gnuplot/5.0.0 and user may not require to add or look for additional software). <br> 
-&nbsp; &nbsp; **For Relion integration variable:** <br>
- &nbsp; &nbsp; export RELION_CTFFIND_EXECUTABLE=/ibex/sw/csg/ctffind/4.1.14/linux_binary/bin/ctffind <br>
+&nbsp; &nbsp; **Source code:** &nbsp; &nbsp; https://grigoriefflab.umassmed.edu/ctffind4 <br> 
+&nbsp; &nbsp;**Module name:** &nbsp; &nbsp;`module load ctffind/4.1.14`  <br> 
+&nbsp; &nbsp; **Dependency:** &nbsp; &nbsp; `gnuplot` 
+<br>  &nbsp; &nbsp; Addressed as a sub-module gnuplot/5.0.0 and user may not require to add or look for additional software. <br> 
+&nbsp; &nbsp; **For Relion integration variable:**  &nbsp; &nbsp; export RELION_CTFFIND_EXECUTABLE=/ibex/sw/csg/ctffind/4.1.14/linux_binary/bin/ctffind <br>
 &nbsp; &nbsp; **Cuda/GPU support:** Yes <br>
 
 ## 3. Gctf
@@ -103,13 +103,10 @@ Reference: https://doi.org/10.3390/life12081267
 
 ## 6. Unblur & summovie 
 &nbsp; &nbsp; **Source code:** https://grigoriefflab.umassmed.edu/unblur_summovie <br>
-<br>
-<br>
 &nbsp; &nbsp; **Module name:** &nbsp; &nbsp; `module load unblur/1.0.2` <br>
 &nbsp; &nbsp; **Dependency:**  &nbsp; &nbsp; `gnuplot` <br> &nbsp; &nbsp; Addressed as a sub-module gnuplot/5.0.0 and the user may not require to add any additional software or modules. <br>
-&nbsp; &nbsp; **Cuda/GPU support:** Yes <br>
+&nbsp; &nbsp; **Cuda/GPU support:** Yes <br> <br> 
 
-<br> <br> 
 &nbsp; &nbsp; **Module name:** <br> &nbsp; &nbsp; `module load summovie/1.0.2` <br>
 &nbsp; &nbsp; **Dependency:** None  <br>
 &nbsp; &nbsp; **Cuda/GPU support:** No <br>
