@@ -9,7 +9,7 @@ Please use `module load relion/4.0.0/openmpi4.0.3_cuda11.2.2` <br/>
 This Relion version 4.0.0 includes (a) Open MPI v4.0.3 and (b) Cuda 11.2.2. 
 The user many not require to add additional software stack. 
 
-Example: 
+Example: <br> 
 **1. Add Relion 4.0.0 version:** 
 
 `$ module load relion/4.0.0/openmpi4.0.3_cuda11.2.2`
@@ -23,14 +23,15 @@ Example:
 &nbsp; &nbsp; &nbsp; Loading module relion 4.0.0 <br> 
 &nbsp; &nbsp; &nbsp; relion 4.0.0 module now loaded <br> 
 
-**2. To know the list of modules in your current BASH environment: **<br> 
+**2. To know the list of modules (in your current BASH environment):**
+
 `$ module list` <br> 
 &nbsp; &nbsp; &nbsp; Currently Loaded Modulefiles: <br> 
 &nbsp; &nbsp; &nbsp;   1) cuda/11.2.2(default)  &nbsp; &nbsp; &nbsp;                  3) openmpi/4.0.3-cuda11.2.2(default) <br> 
  &nbsp; &nbsp; &nbsp;  2) ucx/1.9.0/cuda11.2.2(default)       &nbsp; &nbsp; &nbsp;    4) relion/4.0.0/openmpi4.0.3_cuda11.2.2`
 
-<br> 
-**3. To know the Relion version:** <br> 
+**3. To know the Relion version:**
+
 `$ relion --version` <br> 
   &nbsp; &nbsp; &nbsp; RELION version: 4.0.0-commit-138b9c 
  &nbsp; &nbsp; &nbsp; Precision: BASE=double`
