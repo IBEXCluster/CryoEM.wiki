@@ -2,7 +2,7 @@
 
 To reduce the complexity, the following latest or stable versions are maintained as a production software. Further, the upcoming new Relion version will be tested & added to Ibex software stack and the previous (and old) versions will be deprecated based on the recommendation from the CryoEM user group.
  
-## 1. RELION version: 4.0.0
+## 1. RELION 4.0.0
 
 Please use `module load relion/4.0.0/openmpi4.0.3_cuda11.2.2` <br/>
 
@@ -36,11 +36,12 @@ Example: <br>
   &nbsp; &nbsp; &nbsp; RELION version: 4.0.0-commit-138b9c 
  &nbsp; &nbsp; &nbsp; Precision: BASE=double`
 
-# 2. Relion 3.1.0 
+## 2. Relion 3.1.0 
 
 Please use `module load relion/3.1.0/cuda11.0` <br/>
 
 This Relion version 3.1.0 includes (a) Open MPI v4.0.3, (b) Cuda 11.0 and (c) GNU compiler 6.4.0. 
 The user many not require to add additional software stack. 
 
+<br> 
 
