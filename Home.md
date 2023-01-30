@@ -96,18 +96,17 @@ Reference: https://doi.org/10.3390/life12081267
 
 ## 5. crYOLO 
 &nbsp; &nbsp; **Source code:**  &nbsp; &nbsp; https://cryolo.readthedocs.io/en/stable/ <br>
-&nbsp; &nbsp; **Module name:** &nbsp; &nbsp; module load cryolo/1.8.4 <br>
-&nbsp; &nbsp; **Dependency:** &nbsp; &nbsp; cudatoolkit=10.0.130 <br> &nbsp; &nbsp; (Addressed internally with Miniconda3 environment and user may not require to add or look for any additional software). <br>
+&nbsp; &nbsp; **Module name:** &nbsp; &nbsp; `module load cryolo/1.8.4` <br>
+&nbsp; &nbsp; **Dependency:** &nbsp; &nbsp; `cudatoolkit=10.0.130` <br> &nbsp; &nbsp; Addressed internally with Miniconda3 environment and user may not require to add or look for any additional software. <br>
 &nbsp; &nbsp; **Cuda/GPU support:** Yes <br> 
 
 
 ## 6. Unblur & summovie 
-&nbsp; &nbsp; Source code: https://grigoriefflab.umassmed.edu/unblur_summovie <br>
+&nbsp; &nbsp; **Source code:** https://grigoriefflab.umassmed.edu/unblur_summovie <br>
 <br>
 <br>
-&nbsp; &nbsp; **Module name:** &nbsp; &nbsp; module load unblur/1.0.2 <br>
-&nbsp; &nbsp; **Dependency:**  &nbsp; &nbsp; gnuplot <br> &nbsp; &nbsp; Addressed as a sub-module gnuplot/5.0.0 and the user may not require to add any additional software or modules. <br>
-&nbsp; &nbsp; **Dependency:** GNU plot <br>
+&nbsp; &nbsp; **Module name:** &nbsp; &nbsp; `module load unblur/1.0.2` <br>
+&nbsp; &nbsp; **Dependency:**  &nbsp; &nbsp; `gnuplot` <br> &nbsp; &nbsp; Addressed as a sub-module gnuplot/5.0.0 and the user may not require to add any additional software or modules. <br>
 &nbsp; &nbsp; **Cuda/GPU support:** Yes <br>
 
 <br> <br> 
@@ -117,10 +116,10 @@ Reference: https://doi.org/10.3390/life12081267
 
 ## 7. Resmap
 &nbsp; &nbsp; **Source code:** &nbsp; &nbsp; http://resmap.sourceforge.net/ <br>
-&nbsp; &nbsp; **Module name:** &nbsp; &nbsp; module load resmap/1.1.4  <br>
-&nbsp; &nbsp; **Dependency:** Python, Numpy, GNU plot <br>
+&nbsp; &nbsp; **Module name:** &nbsp; &nbsp; `module load resmap/1.1.4`  <br>
+&nbsp; &nbsp; **Dependency:** `Python`, `Numpy`, `GNU plot` <br>
 Added as a conda env. and no additional modules or software required.  <br>
-&nbsp; &nbsp; **For Relion integration variable:**  &nbsp; &nbsp; Export RELION_RESMAP_EXECUTABLE= /ibex/sw/csg/resmap/1.1.4/linux_binary/ResMap <br>
+&nbsp; &nbsp; **For Relion integration variable:**  &nbsp; &nbsp; `Export RELION_RESMAP_EXECUTABLE= /ibex/sw/csg/resmap/1.1.4/linux_binary/ResMap` <br>
 &nbsp; &nbsp;	**Cuda/GPU support:** No <br>
 
 
