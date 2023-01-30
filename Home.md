@@ -1,20 +1,20 @@
 # Relion software:
 
-To reduce the complexity, the following latest or stable versions are maintained as a production software. Further, the upcoming new Relion version will be tested & added to Ibex software stack and the previous (and old) versions will be deprecated based on the recommendation from the CryoEM user group.
+To reduce the complexity, the following latest or stable versions are maintained at Ibex cluster as a production software. Further, the upcoming new Relion version will be tested & added to the Ibex software stack and the previous (and old) versions will be deprecated based on the recommendation from the CryoEM user group.
  
 ## 1. RELION 4.0.0
 
 Please use `module load relion/4.0.0/openmpi4.0.3_cuda11.2.2` <br/>
 
-This Relion version 4.0.0 includes (a) Open MPI v4.0.3 and (b) Cuda 11.2.2. 
-The user many not require to add additional software stack. 
+This Relion version 4.0.0 includes (a) Open MPI v4.0.3 and (b) Cuda 11.2.2. <br> 
+The user many not require to add any additional dependency software. 
 
 Example: <br> 
 **1. Add Relion 4.0.0 version:** 
 
 `$ module load relion/4.0.0/openmpi4.0.3_cuda11.2.2`
 
-   &nbsp; &nbsp; &nbsp; Loading module for CUDA 11.2.2 <br> 
+&nbsp; &nbsp; &nbsp; Loading module for CUDA 11.2.2 <br> 
 &nbsp; &nbsp; &nbsp; CUDA 11.2.2 is now loaded <br> 
 &nbsp; &nbsp; &nbsp; Loading module for CUDA 11.2.2 <br> 
 &nbsp; &nbsp; &nbsp; CUDA 11.2.2 is now loaded <br> 
