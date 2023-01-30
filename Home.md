@@ -23,16 +23,14 @@ Example, Add Relion 4.0.0 version:
 &nbsp; &nbsp; &nbsp; relion 4.0.0 module now loaded <br> 
 
 To know the list of modules: <br> 
-
-`$ module list` 
-&nbsp; &nbsp; &nbsp; Currently Loaded Modulefiles:
-&nbsp; &nbsp; &nbsp;   1) cuda/11.2.2(default)  &nbsp; &nbsp; &nbsp;                  3) openmpi/4.0.3-cuda11.2.2(default)
+`$ module list` <br> 
+&nbsp; &nbsp; &nbsp; Currently Loaded Modulefiles: <br> 
+&nbsp; &nbsp; &nbsp;   1) cuda/11.2.2(default)  &nbsp; &nbsp; &nbsp;                  3) openmpi/4.0.3-cuda11.2.2(default) <br> 
  &nbsp; &nbsp; &nbsp;  2) ucx/1.9.0/cuda11.2.2(default)       &nbsp; &nbsp; &nbsp;    4) relion/4.0.0/openmpi4.0.3_cuda11.2.2`
 
 <br> 
 To know the Relion version: <br> 
-
-`$ relion --version`
+`$ relion --version` <br> 
  
  &nbsp; &nbsp; &nbsp; RELION version: 4.0.0-commit-138b9c 
  &nbsp; &nbsp; &nbsp; Precision: BASE=double`
