@@ -52,3 +52,103 @@ Some third-party software for (a) Particle picking (b) Ab initio model building,
 ![](https://www.hpc.kaust.edu.sa/sites/default/files/files/public/IBEX/Ibex_101/Relion_workflow.png)
 
 Reference: https://doi.org/10.3390/life12081267 
+
+# Third-party Software
+
+## 0. PDF viewer 
+&nbsp; &nbsp; **Linux binary:**  evince <br> 
+&nbsp; &nbsp; For Relion integration variable: <br> 
+	`export RELION_PDFVIEWER_EXECUTABLE=evince`
+    &nbsp; &nbsp; Example: 
+ &nbsp; &nbsp;      `$RELION_PDFVIEWER_EXECUTABLE histogram_nrparts.eps ` <br> 
+&nbsp; &nbsp; 	`$RELION_PDFVIEWER_EXECUTABLE myfile.pdf` <br> 
+&nbsp; &nbsp; **Dependency:** none
+&nbsp; &nbsp; **Cuda/GPU support:** N/A
+
+
+1.	Motioncor2
+Source code: https://emcore.ucsf.edu/ucsf-software 
+Module name: module load motioncor2/1.5.0
+Dependency: cuda/11.2.2 
+Addressed internally adding as a sub-module and user may not require adding or look for additional software) 
+	For Relion integration variable:  
+export RELION_MOTIONCOR2_EXECUTABLE=/ibex/sw/csg/motioncor2/1.5.0/linux_binary/MotionCor2_1.5.0/MotionCor2
+Cuda/GPU support: Yes
+
+
+2.	Ctfind-4.1
+Source code:  https://grigoriefflab.umassmed.edu/ctffind4 
+Module name: module load ctffind/4.1.14  
+Dependency: gnuplot 
+Addressed as a sub-module gnuplot/5.0.0 and user may not require adding or look for additional software. 
+For Relion integration variable: 
+export RELION_CTFFIND_EXECUTABLE=/ibex/sw/csg/ctffind/4.1.14/linux_binary/bin/ctffind
+Cuda/GPU support: Yes
+
+3.	Gctf
+Source code: https://www.mrc-lmb.cam.ac.uk/kzhang/ 
+Status:  Deprecated (as per the developer advise)  
+
+
+4.	TOPAZ
+Source code:  https://cb.csail.mit.edu/cb/topaz/
+Module name: module load topaz/0.2.5
+Dependency: none
+For Relion integration variable: 
+Export RELION_TOPAZ_EXECUTABLE=
+/ibex/sw/csg/topaz/0.2.5/el7.9_conda/miniconda3/envs/topaz/bin/topaz
+Cuda/GPU support: Yes
+
+5.	crYOLO 
+Source code:  https://cryolo.readthedocs.io/en/stable/
+Module name: module load cryolo/1.8.4
+Dependency: cudatoolkit=10.0.130 
+Addressed internally with Miniconda3 and user may not require adding or look for additional software. 
+Cuda/GPU support: Yes
+
+
+6.	Unblur & summovie 
+Source code: https://grigoriefflab.umassmed.edu/unblur_summovie
+
+Module name: module load unblur/1.0.2
+Dependency: gnuplot 
+Addressed as a sub-module gnuplot/5.0.0 and the user may not require to add additional software or modules
+Dependency: GNU plot 
+Cuda/GPU support: Yes
+
+Module name: module load summovie/1.0.2 
+Dependency: None 
+Cuda/GPU support: No
+
+7.	Resmap
+Source code: http://resmap.sourceforge.net/
+Module name: module load resmap/1.1.4 
+Dependency: Python, Numpy, GNU plot 
+Added as a conda env. and no additional modules or software required. 
+For Relion integration variable: 
+Export RELION_RESMAP_EXECUTABLE= /ibex/sw/csg/resmap/1.1.4/linux_binary/ResMap
+	Cuda/GPU support: No
+
+
+
+8.	cisTEM
+Source code: https://cistem.org/ 
+Module name:  module load cistem/1.0.0
+Dependency: none 
+             Cuda/GPU support: No
+
+
+9.	CryoDRGN 
+Source code: https://github.com/zhonge/cryodrgn
+Module name:  module load cryodrgn/1.1.2
+Dependency:  pytorch, pandas, jupyterlab 
+ Added as a conda env. and no additional modules or software required 
+Cuda/GPU support: Yes (e.g., for training the dataset) 
+
+10.	DeepEMhancer
+Source code: https://github.com/rsanchezgarc/deepEMhancer
+Module name:  module load deepemhancer/0.15 
+Dependency: Cuda 11.8, tensorflow-gpu=2.10
+Added as a conda env. for cuda and TensorFlow and no additional modules or software required 
+Cuda/GPU support: Yes (e.g., for deepLearning and multi-GPUs) 
+
