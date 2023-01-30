@@ -45,3 +45,6 @@ The user many not require to add additional software stack.
 
 <br> 
 
+# Relion workflow 
+
+![](https://www.hpc.kaust.edu.sa/sites/default/files/files/public/IBEX/Ibex_101/Relion_workflow.png)
