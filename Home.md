@@ -47,4 +47,8 @@ The user many not require to add additional software stack.
 
 # Relion workflow 
 
+Some third-party software for (a) Particle picking (b) Ab initio model building, 3D Classification/Refinement and (c) Post processing are included in Ibex cluster.    
+
 ![](https://www.hpc.kaust.edu.sa/sites/default/files/files/public/IBEX/Ibex_101/Relion_workflow.png)
+
+Reference: https://doi.org/10.3390/life12081267 
